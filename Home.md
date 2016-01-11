@@ -4,17 +4,17 @@ This is an implementation in C of the Gravner-Griffeath algorithm. [Here](https:
 
 ## Algorithm
 The Gravner-Griffeath algorithm follows this assumptions:
-    1. The mesoscopic micrometer-scale building blocks are appropriately scaled translates of the fundamental prism, which has a hexagonal base of side length 1/3 and height 1.
-    2. In its early stages of growth, from microscopic to mesoscopic, the crystal forms a hexagonal prism, and then it maintains this shape until it reaches the size of a few micrometers across.
-    3. Diffusion outside the crystal is isotropic except possibly for a small drift in the vertical direction.
-    4. Crystallization rates depend on the direction and local convexity at the boundary.
-    5. Melting at the crystal edge creates a boundary layer.
+* The mesoscopic micrometer-scale building blocks are appropriately scaled translates of the fundamental prism, which has a hexagonal base of side length 1/3 and height 1.
+* In its early stages of growth, from microscopic to mesoscopic, the crystal forms a hexagonal prism, and then it maintains this shape until it reaches the size of a few micrometers across.
+* Diffusion outside the crystal is isotropic except possibly for a small drift in the vertical direction.
+* Crystallization rates depend on the direction and local convexity at the boundary.
+* Melting at the crystal edge creates a boundary layer.
 
 There are 4 major steps in the update rule of the snowflake growth:
-    1. Diffusion
-    2. Freezing
-    3. Attachment
-    4. Melting
+* Diffusion
+* Freezing
+* Attachment
+* Melting
 
 ## Implementation
 
