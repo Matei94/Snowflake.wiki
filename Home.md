@@ -19,13 +19,13 @@ There are 4 major steps in the update rule of the snowflake growth:
 ## Implementation
 
 ## Results
-![snowflake ](https://github.com/Matei94/Snowflake/blob/master/galery/snowflake.ppm).
-![snowflake1](https://github.com/Matei94/Snowflake/blob/master/galery/snowflake_1.ppm).
-![snowflake2](https://github.com/Matei94/Snowflake/blob/master/galery/snowflake_2.ppm).
-![snowflake3](https://github.com/Matei94/Snowflake/blob/master/galery/snowflake_3.ppm).
-![snowflake4](https://github.com/Matei94/Snowflake/blob/master/galery/snowflake_4.ppm).
-![snowflake5](https://github.com/Matei94/Snowflake/blob/master/galery/snowflake_5.ppm).
-![snowflake6](https://github.com/Matei94/Snowflake/blob/master/galery/snowflake_6.ppm).
-![snowflake7](https://github.com/Matei94/Snowflake/blob/master/galery/snowflake_7.ppm).
-![snowflake8](https://github.com/Matei94/Snowflake/blob/master/galery/snowflake_8.ppm).
-![snowflake9](https://github.com/Matei94/Snowflake/blob/master/galery/snowflake_9.ppm).
+![snowflake ](https://github.com/Matei94/Snowflake/blob/master/galery/snowflake.png).
+![snowflake1](https://github.com/Matei94/Snowflake/blob/master/galery/snowflake_1.png).
+![snowflake2](https://github.com/Matei94/Snowflake/blob/master/galery/snowflake_2.png).
+![snowflake3](https://github.com/Matei94/Snowflake/blob/master/galery/snowflake_3.png).
+![snowflake4](https://github.com/Matei94/Snowflake/blob/master/galery/snowflake_4.png).
+![snowflake5](https://github.com/Matei94/Snowflake/blob/master/galery/snowflake_5.png).
+![snowflake6](https://github.com/Matei94/Snowflake/blob/master/galery/snowflake_6.png).
+![snowflake7](https://github.com/Matei94/Snowflake/blob/master/galery/snowflake_7.png).
+![snowflake8](https://github.com/Matei94/Snowflake/blob/master/galery/snowflake_8.png).
+![snowflake9](https://github.com/Matei94/Snowflake/blob/master/galery/snowflake_9.png).
