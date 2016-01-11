@@ -17,6 +17,9 @@ There are 4 major steps in the update rule of the snowflake growth:
 * Melting
 
 ## Implementation
+* Graphic module - using X11
+* Branch generation - Gravner-Griffeath algorithm
+* Picture build and save - saved to humad readable ppm format
 
 ## Results
 ![snowflake ](https://github.com/Matei94/Snowflake/blob/master/galery/snowflake.png).
