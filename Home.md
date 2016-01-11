@@ -2,6 +2,14 @@
 
 This is an implementation in C of the Gravner-Griffeath algorithm. [Here](https://www.math.ucdavis.edu/static/research/infovault/gravner/Phy_Rev_E-79-2009.pdf) it is the article that explains the three-dimensional mesoscopic approach in simulating the growth of an snowflake.
 
+## Team
+  * Razvan MATEI 341C5 [matei.rm94@gmail.com] - Dev
+  * Alex FLOREA 341C5 [alex.florea0106@gmail.com] - Dev
+  * Ionut PATULEA 341C5 [ionut.patulea@gmail.com] - Dev
+  * Oana SPATARELU 341C5 [oana.spatarelu17@gmail.com] - Technical writer
+  * Tudor ZUGRAVU 341C5 [tudor.zugravu@gmail.com] - Dev / Tester
+  * Andrei-Emanuel VASILESCU 342C5[andreivasilescu1@gmail.com] - Technical writer
+
 ## Algorithm
 The Gravner-Griffeath algorithm follows this assumptions:
 * The mesoscopic micrometer-scale building blocks are appropriately scaled translates of the fundamental prism, which has a hexagonal base of side length 1/3 and height 1.
@@ -20,6 +28,14 @@ There are 4 major steps in the update rule of the snowflake growth:
 * Graphic module - using X11
 * Branch generation - Gravner-Griffeath algorithm
 * Picture build and save - saved to humad readable ppm format
+
+## Running
+```
+make build
+make run
+make clean
+```
+
 
 ## Results
 ![snowflake ](https://github.com/Matei94/Snowflake/blob/master/galery/snowflake.png).
